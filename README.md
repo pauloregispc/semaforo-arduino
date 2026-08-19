@@ -22,6 +22,22 @@ Resistores 3 1kΩ
 Resistores 3 5kΩ (numero de resistores de 1k no momento de execução do projeto eram insuficientes)
 Jumpers (macho-macho) vários
 
+#Esquema de montagem
+VIA A - LED Verde - Pino 2
+VIA A - LED Amarelo - Pino 3
+VIA A - LED Vermelho - Pino 4
+VIA B - LED Verde - Pino 9
+VIA B - LED Amarelo - Pino 10
+VIA B - LED Vermelho - Pino 11
+
+[Ver foto do projeto](Imagens/semaforos_normal.jpeg)
+
+Todos os LEDs ligados em seus respectivos pinos digitais com um resistor em série de 1kΩ na Via A e 5kΩ na Via B e o negativo de todos ligados no GND do Arduíno.
+
+#Demonstração 
+[Ver vídeo do projeto](Vídeos/projeto_eletronica_semaforo.mp4)
+
+
 # O que aprendi com esse projeto
 - Programação: Usei pinMode(), digitalWrite() e delay() para controlar os LEDS.
 - Lógica: entendi como funciona uma máquina de estados com 6 etapas
