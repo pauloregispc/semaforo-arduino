@@ -1,6 +1,6 @@
-#Semáforos em um Cruzamento com Arduino
+# Semáforos em um Cruzamento com Arduino
 
-#Descrição
+# Descrição
 Este é o meu primeiro projeto de eletrônica com Arduino.
 
 Dois semáforos que simulam o cruzamento de uma rua ou avenida com dois conjutos de LEDS (Via A e Via B).
@@ -22,7 +22,7 @@ Resistores 3 1kΩ
 Resistores 3 5kΩ (numero de resistores de 1k no momento de execução do projeto eram insuficientes)
 Jumpers (macho-macho) vários
 
-#Esquema de montagem
+# Esquema de montagem
 VIA A - LED Verde - Pino 2
 VIA A - LED Amarelo - Pino 3
 VIA A - LED Vermelho - Pino 4
@@ -34,7 +34,8 @@ VIA B - LED Vermelho - Pino 11
 
 Todos os LEDs ligados em seus respectivos pinos digitais com um resistor em série de 1kΩ na Via A e 5kΩ na Via B e o negativo de todos ligados no GND do Arduíno.
 
-#Demonstração 
+# Demonstração 
+
 [Ver vídeo do projeto](Vídeos/projeto_eletronica_semaforo.mp4)
 
 
